@@ -23,7 +23,7 @@ google-auth-oauthlib==1.5.0
 # Modo servidor (--serve)
 fastapi==0.165.0
 pydantic==2.14.4
-uvicorn==0.54.0
+uvicorn==0.55.0
 typing_extensions==4.16.0
 
 # Opcional: métricas de memoria
